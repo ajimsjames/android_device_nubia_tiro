@@ -3,3 +3,10 @@ ro.vendor.feature.camera_series_info=ZteRedMagic9
 ro.vendor.feature.nubia.exif.module=NUBIA_REDMAGIC9S
 ro.vendor.mifavor.custom=abroad
 ro.vendor.product.ztename=REDMAGIC 9 Pro
+
+# Slider
+ro.vendor.slider.code=40
+ro.vendor.slider.direction=up
+ro.vendor.slider.edge=right
+ro.vendor.slider.input_name=gpio-keys_nubia
+ro.vendor.slider.offset_pixels=1548

@@ -24,5 +24,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     SettingsProviderResTiro
 
+# Slider
+PRODUCT_PACKAGES += \
+    LineageSlider \
+    vendor.lineage.slider-service.default
+
 # Inherit from proprietary targets
 $(call inherit-product, vendor/nubia/tiro/tiro-vendor.mk)
