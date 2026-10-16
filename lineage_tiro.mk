@@ -32,3 +32,7 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildFingerprint=nubia/NX769J-UN/NX769J:15/AQ3A.240812.002/20251224.151310:user/release-keys \
     DeviceName=$(PRODUCT_SYSTEM_DEVICE) \
     DeviceProduct=$(PRODUCT_SYSTEM_NAME)
+
+# Placeholder App for Dialer and Messaging default roles
+PRODUCT_PACKAGES += \
+    MediaStubApp
